@@ -6,6 +6,10 @@ Search bar for searching specific products.
 
 Account creation for new users and login for exsisting users.
 
+**Product pages**
+
+View details for a specific product. 
+
 **Shopping cart**
 
 Adding and viewing selected products in cart.
