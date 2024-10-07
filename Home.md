@@ -14,7 +14,7 @@ View details for a specific product.
 
 Adding and viewing selected products in cart.
 
-**Product selection**
+**Product categories**
 
 Viewing specific type of products.
 
