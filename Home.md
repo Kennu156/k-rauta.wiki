@@ -1,6 +1,6 @@
 **Product search**
 
-Search bar for searching specific products.
+User can search for specific products using keywords.
 
 **User registration and login**
 
